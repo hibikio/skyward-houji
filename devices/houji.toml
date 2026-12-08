@@ -118,7 +118,6 @@ path = "/vendor/bin/hw/android.hardware.gatekeeper-service-qti"
 libraries = ["/kmlibs", "/system/lib64", "/vendor/lib64", "/vendor/lib64/hw"]
 environment = { LD_CONFIG_FILE = "/kmlibs/ld.config.txt" }
 ready_service = "android.hardware.gatekeeper.IGatekeeper/default"
-description = "/vendor/etc/vintf/manifest_pineapple.xml"
 user = "system"
 groups = ["system"]
 
@@ -173,8 +172,10 @@ probe = "http://connect.rom.miui.com/generate_204"
 server = "https://update.miui.com/updates/miotaV3.php"
 
 # The stock build the recovery is made on: the Chinese system's
-# OS3.0.307.0, whose full update package on the phone maker's own download
-# server holds the recovery partition the recovery is built on top of.
+# OS3.0.307.0 (Android 16), whose full update package on the phone maker's
+# own download server holds the recovery partition the recovery is built
+# on top of. This fork stays on the phone's own OS release so the image
+# keeps working with the firmware it was verified on.
 [stock]
 version = "OS3.0.307.0.WNCCNXM"
 package = "https://bkt-sgp-miui-ota-update-alisgp.oss-ap-southeast-1.aliyuncs.com/OS3.0.307.0.WNCCNXM/houji-ota_full-OS3.0.307.0.WNCCNXM-user-16.0-8f4e9f2429.zip"
