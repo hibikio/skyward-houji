@@ -105,7 +105,7 @@ merged, super and the logical partitions in it are not flashed.
 | --- | --- | --- |
 | Xiaomi 17 Ultra | `nezha` | OS4.0.4.0.XPACNXM (Android 17) |
 | Xiaomi 13 Ultra | `ishtar` | OS3.0.308.0.WMACNXM (Android 16) |
-| Xiaomi 14 | `houji` | OS3.0.307.0.WNCCNXM (Android 16) |
+| Xiaomi 14 | `houji` | OS4.0.2.0.XNCCNXM (Android 17) |
 | REDMI K60 Pro | `socrates` | OS4.0.0.24.XMKCNXM (Android 17) |
 | Xiaomi 15 Pro | `haotian` | OS3.0.309.0.WOBCNXM (Android 16) |
 
